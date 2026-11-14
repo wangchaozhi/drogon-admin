@@ -5,6 +5,22 @@
 
 基于 **Drogon** 的模块化 C++ Web 服务骨架 + **React 19 + Ant Design 6** 前端，Windows + MSVC + vcpkg 构建。全链路 **C++20 协程**（`drogon::Task` / `AsyncTask` / `co_await execSqlCoro`），无同步 SQL 阻塞 event loop。
 
+## 项目截图
+
+图片来自[知乎项目介绍](https://zhuanlan.zhihu.com/p/2096936958840804441)。
+
+**系统仪表盘**
+
+![系统仪表盘](docs/images/zhihu/2096936958840804441-01.jpg)
+
+**用户管理**
+
+![用户管理](docs/images/zhihu/2096936958840804441-02.jpg)
+
+**审计日志**
+
+![审计日志](docs/images/zhihu/2096936958840804441-03.jpg)
+
 ## 目录结构
 
 ```
